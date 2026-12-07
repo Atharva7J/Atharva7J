@@ -10,12 +10,6 @@ I'm a third-year CSE student at Vishwakarma Institute of Technology, Pune, speci
 
 My work so far includes a **published IEEE conference paper** 📘, a **published Indian patent application** 🔐, and several hardware and web prototypes 🔌. I'm currently focused on explainable AI, edge computing and reliable full-stack applications.
 
-## ⚡ Now Building
-
-- 🤖 **Explainable credit risk system:** XGBoost + SHAP with reliability-aware decision routing *(in progress)*
-- 🧮 **Practice:** DSA, problem solving and software engineering fundamentals
-- 📡 **Exploring:** edge intelligence on low-power IoT devices
-
 ## 🚀 Featured Projects
 
 | 🧩 Project | 🎯 What it does | 🛠️ Stack | 🔗 Repo |

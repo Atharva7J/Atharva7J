@@ -25,8 +25,9 @@ My work so far includes a **published IEEE conference paper** 📘, a **publishe
   - 🔗 [Read the paper (IEEE Xplore)](https://ieeexplore.ieee.org/abstract/document/11581811)
   - ✅ Indexed in Scopus
   - 🎓 [Google Scholar](PASTE-SCHOLAR-LINK-HERE)
-- 🔐 **Patent published**: *A Doorbell System for Deaf Users* (Application No. 202621051839, Patent Journal, 26/06/2026)
+- 🔐 **Patent published**: *A Doorbell System for Deaf Users* ([Application No. 202621051839](https://iprsearch.ipindia.gov.in/PatentSearch/PatentSearch/ViewApplicationStatus), Patent Journal, 26/06/2026)
 - 🛡️ **Patent filed**: *Hybrid Intrusion Detection System for Real-Time Threat Mitigation*
+  
 ## 🧰 Tech Stack
 
 ### 💻 Languages

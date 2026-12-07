@@ -22,9 +22,11 @@ My work so far includes a **published IEEE conference paper** 📘, a **publishe
 ## 📚 Publications & Patents
 
 - 📘 **IEEE CCGE 2026**: *An IoT-Enabled Multi-Modal Assistive Framework for the Hearing Impaired*
+  - 🔗 [Read the paper (IEEE Xplore)](https://ieeexplore.ieee.org/abstract/document/11581811)
+  - ✅ Indexed in Scopus
+  - 🎓 [Google Scholar](PASTE-SCHOLAR-LINK-HERE)
 - 🔐 **Patent published**: *A Doorbell System for Deaf Users* (Application No. 202621051839, Patent Journal, 26/06/2026)
 - 🛡️ **Patent filed**: *Hybrid Intrusion Detection System for Real-Time Threat Mitigation*
-
 ## 🧰 Tech Stack
 
 ### 💻 Languages
